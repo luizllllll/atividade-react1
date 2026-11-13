@@ -2,6 +2,8 @@
 
 Primeira aplicação React criada com **Vite**, aplicando os conceitos iniciais de **JSX** e **componentização**.
 
+**Autor:** Luiz Felipe
+
 ## Como rodar
 
 ```bash

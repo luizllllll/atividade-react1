@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2026 - Primeiro App React. Feito com Vite + React.</p>
+      <p>© 2026 - Minha Pokédex. Feito com Vite + React. Imagens da PokeAPI.</p>
     </footer>
   );
 }

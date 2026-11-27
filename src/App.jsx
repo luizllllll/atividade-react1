@@ -3,41 +3,55 @@ import Footer from './components/Footer/Footer';
 import Card from './components/Card/Card';
 import Lista from './components/Lista/Lista';
 
+const URL_IMAGEM = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork';
+
 function App() {
-  const cards = [
+  // Dados dos cards: cada objeto vira um <Card> recebendo as informações via props
+  const iniciais = [
     {
       id: 1,
-      titulo: 'JSX',
-      descricao: 'Sintaxe que permite escrever HTML dentro do JavaScript.',
+      titulo: 'Bulbasaur',
+      descricao: 'Tipo Planta/Veneno. Carrega uma semente nas costas que cresce junto com ele.',
+      imagem: `${URL_IMAGEM}/1.png`,
     },
     {
-      id: 2,
-      titulo: 'Componentes',
-      descricao: 'Pedaços reutilizáveis da interface, criados como funções.',
+      id: 4,
+      titulo: 'Charmander',
+      descricao: 'Tipo Fogo. A chama na ponta da cauda mostra a força e o humor dele.',
+      imagem: `${URL_IMAGEM}/4.png`,
     },
     {
-      id: 3,
-      titulo: 'Props',
-      descricao: 'Dados passados de um componente pai para um componente filho.',
+      id: 7,
+      titulo: 'Squirtle',
+      descricao: 'Tipo Água. Se protege dentro do casco e ataca com jatos de água.',
+      imagem: `${URL_IMAGEM}/7.png`,
     },
   ];
 
-  const tecnologias = ['HTML', 'CSS', 'JavaScript', 'React', 'Vite'];
+  const minhaEquipe = ['Pikachu', 'Charizard', 'Gengar', 'Lapras', 'Snorlax', 'Dragonite'];
 
   return (
     <>
-      <Header titulo="Meu Primeiro App React" />
+      <Header titulo="Minha Pokédex" />
 
       <main className="conteudo">
-        <section className="cards">
-          {cards.map((card) => (
-            <Card key={card.id} titulo={card.titulo} descricao={card.descricao} />
-          ))}
+        <section>
+          <h2 className="secao-titulo">Pokémon iniciais</h2>
+          <div className="cards">
+            {iniciais.map((pokemon) => (
+              <Card
+                key={pokemon.id}
+                titulo={pokemon.titulo}
+                descricao={pokemon.descricao}
+                imagem={pokemon.imagem}
+              />
+            ))}
+          </div>
         </section>
 
         <section>
-          <h2>Tecnologias estudadas</h2>
-          <Lista itens={tecnologias} />
+          <h2 className="secao-titulo">Minha equipe</h2>
+          <Lista itens={minhaEquipe} />
         </section>
       </main>
 

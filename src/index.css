@@ -20,8 +20,8 @@ body {
 }
 
 .header {
-  background-color: #20232a;
-  color: #61dafb;
+  background-color: #dc2626;
+  color: #ffffff;
   padding: 24px;
   text-align: center;
 }
@@ -56,9 +56,18 @@ body {
 }
 
 .card-imagem {
-  width: 100%;
-  border-radius: 4px;
-  margin-bottom: 12px;
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 12px;
+  object-fit: contain;
+  background-color: #f3f4f6;
+  border-radius: 50%;
+}
+
+.secao-titulo {
+  margin-bottom: 16px;
+  color: #20232a;
 }
 
 .lista {

@@ -1,6 +1,6 @@
-# Primeiro App React
+# Minha Pokédex - Primeiro App React
 
-Primeira aplicação React criada com **Vite**, aplicando os conceitos iniciais de **JSX** e **componentização**.
+Primeira aplicação React criada com **Vite**, aplicando os conceitos iniciais de **JSX** e **componentização**. O tema é uma Pokédex: os Cards mostram os Pokémon iniciais (nome, descrição e imagem recebidos via props) e a Lista mostra a minha equipe.
 
 **Autor:** Luiz Felipe
 
@@ -18,8 +18,8 @@ src/
 ├── components/
 │   ├── Header/Header.jsx   → título da página (recebe a prop "titulo")
 │   ├── Footer/Footer.jsx   → texto de rodapé
-│   ├── Card/Card.jsx       → card que recebe titulo, descricao e imagem via props
-│   └── Lista/Lista.jsx     → recebe um array de strings e renderiza um <ul> com .map()
+│   ├── Card/Card.jsx       → card de Pokémon que recebe titulo, descricao e imagem via props
+│   └── Lista/Lista.jsx     → recebe a equipe (array de strings) e renderiza um <ul> com .map()
 ├── App.jsx                 → importa e renderiza os componentes dentro de um Fragment <> </>
 ├── main.jsx
 └── index.css
